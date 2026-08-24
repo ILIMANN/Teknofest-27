@@ -1,0 +1,13 @@
+material Tabela/Durak
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture durak.png
+      }
+    }
+  }
+}

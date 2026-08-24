@@ -1,0 +1,13 @@
+material Tabela/Ciftyol
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture ciftyol_kare.png
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+material Tabela/Solseritduzenleme
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture solseritduzenleme_dikdortgen.png
+      }
+    }
+  }
+}

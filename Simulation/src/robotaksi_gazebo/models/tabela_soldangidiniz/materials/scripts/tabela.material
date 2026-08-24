@@ -1,0 +1,13 @@
+material Tabela/Soldangidiniz
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture soldangidiniz_daire.png
+      }
+    }
+  }
+}

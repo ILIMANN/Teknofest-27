@@ -1,0 +1,13 @@
+material Tabela/Sagdangidiniz
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture sagdangidiniz_daire.png
+      }
+    }
+  }
+}

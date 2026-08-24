@@ -1,0 +1,13 @@
+material Tabela/Dur
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture dur_altigen.png
+      }
+    }
+  }
+}

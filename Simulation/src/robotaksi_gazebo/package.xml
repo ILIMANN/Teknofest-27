@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robotaksi_gazebo</name>
+  <version>0.0.0</version>
+  <description>Robotaksi Gazebo vehicle ECU, plant, and sensor simulation.</description>
+  <maintainer email="dev@example.com">developer</maintainer>
+  <license>Unspecified</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>gazebo_ros</depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <depend>can_msgs</depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <depend>geometry_msgs</depend>
+  <exec_depend>lifecycle_msgs</exec_depend>
+  <depend>nav_msgs</depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <depend>rclcpp</depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>ros2_socketcan</exec_depend>
+  <exec_depend>smart_can_stuff</exec_depend>
+  <exec_depend>smart_can_msgs</exec_depend>
+  <depend>std_msgs</depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>stereo_msgs</exec_depend>
+  <depend>tf2_ros</depend>
+  <exec_depend>velodyne_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>zed_interfaces</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <gazebo_ros gazebo_model_path="${prefix}/models" plugin_path="${prefix}/lib"/>
+  </export>
+</package>

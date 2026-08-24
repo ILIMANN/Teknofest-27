@@ -1,0 +1,13 @@
+material Tabela/Tunel
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture tunel.png
+      }
+    }
+  }
+}

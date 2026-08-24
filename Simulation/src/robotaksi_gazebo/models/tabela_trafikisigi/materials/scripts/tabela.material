@@ -1,0 +1,13 @@
+material Tabela/Trafikisigi
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture trafikisigi_eskenarucgen.png
+      }
+    }
+  }
+}

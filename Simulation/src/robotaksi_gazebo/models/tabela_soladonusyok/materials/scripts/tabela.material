@@ -1,0 +1,13 @@
+material Tabela/Soladonusyok
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture soladonusyok_daire.png
+      }
+    }
+  }
+}

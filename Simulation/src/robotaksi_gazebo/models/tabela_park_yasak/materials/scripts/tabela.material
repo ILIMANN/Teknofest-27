@@ -1,0 +1,13 @@
+material Tabela/ParkYasak
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture park_yasak.png
+      }
+    }
+  }
+}

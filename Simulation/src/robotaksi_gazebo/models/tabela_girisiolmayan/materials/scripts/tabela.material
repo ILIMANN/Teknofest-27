@@ -1,0 +1,13 @@
+material Tabela/Girisiolmayan
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture girisiolmayan_daire.png
+      }
+    }
+  }
+}

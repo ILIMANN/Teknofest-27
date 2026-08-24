@@ -1,0 +1,13 @@
+material Tabela/Sagamecburi
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture sagamecburi_daire.png
+      }
+    }
+  }
+}

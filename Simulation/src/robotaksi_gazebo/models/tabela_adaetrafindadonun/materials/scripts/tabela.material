@@ -1,0 +1,13 @@
+material Tabela/Adaetrafindadonun
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture adaetrafindadonun_daire.png
+      }
+    }
+  }
+}

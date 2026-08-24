@@ -1,0 +1,13 @@
+material Tabela/Sagadonusyok
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture sagadonusyok_daire.png
+      }
+    }
+  }
+}

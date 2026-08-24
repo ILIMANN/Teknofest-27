@@ -1,0 +1,13 @@
+material Tabela/Yayagecidi
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture yayagecidi_kare.png
+      }
+    }
+  }
+}

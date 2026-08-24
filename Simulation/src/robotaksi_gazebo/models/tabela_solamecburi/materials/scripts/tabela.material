@@ -1,0 +1,13 @@
+material Tabela/Solamecburi
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture solamecburi.png
+      }
+    }
+  }
+}

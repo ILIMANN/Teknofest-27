@@ -1,0 +1,13 @@
+material Tabela/Park
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture park.png
+      }
+    }
+  }
+}

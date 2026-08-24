@@ -1,0 +1,13 @@
+material Tabela/Ilerileyiniz
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture ilerileyiniz_daire.png
+      }
+    }
+  }
+}
